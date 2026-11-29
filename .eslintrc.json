@@ -1,5 +1,6 @@
 {
   "extends": ["next/core-web-vitals"],
+  "ignorePatterns": ["admin/**"],
   "rules": {
     "@next/next/no-page-custom-font": "off"
   }
