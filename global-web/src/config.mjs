@@ -1,0 +1,15 @@
+export const config = {
+  brand: 'Vexira VPN',
+  operator: 'Vexira Digital LLC',
+  developer: 'VexiraLabs',
+  infrastructure: 'VexiraHost',
+  email: 'support@vpn.vexirahost.com',
+  origin: 'https://vexira-vpn-global.tabr1z.chatgpt.site',
+  apiBase: 'https://novapi.vexirahost.com/api',
+  playUrl: 'https://play.google.com/store/apps/details?id=com.vexiravpn',
+  appStoreUrl: '', windowsUrl: '', macosUrl: '',
+  androidVersion: '1.2.0', androidCode: 12,
+  apk: '/downloads/VexiraVPN-1.2.0-12.apk',
+  apkSha256: 'd840c203c845645f92d4871c7c88e29792167920bd4d2433f5573b2ba7eeb1bc',
+  legalDate: '2026-12-01',
+};

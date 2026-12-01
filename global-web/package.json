@@ -1,0 +1,12 @@
+{
+  "name": "vexira-vpn-global-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check public/assets/app.js && node --check public/assets/api.js && node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "python -m http.server 5108 --bind 127.0.0.1 --directory dist"
+  }
+}
